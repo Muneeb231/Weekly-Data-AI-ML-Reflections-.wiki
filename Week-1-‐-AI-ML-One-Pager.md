@@ -19,7 +19,7 @@ Along with the ML Specialization course, I reviewed my notes on important mathem
     - Clustering - Groups data into categories, finds patterns based off of raw data. Used in marketing, ads, etc.
 
 - Cost = basically tlls machine how wrong they are
-  - # of errrors / # of predictions
+  - \# of errrors / # of predictions
 - The study of machine learning can be oversimplified to the minimization of the cost function. 
 
 ### Matricies
