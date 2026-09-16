@@ -1,2 +1,4 @@
 Welcome to the Weekly-Data-AI-ML-Reflections- wiki!
-week 1 - [One Pager](https://github.com/Muneeb231/Weekly-Data-AI-ML-Reflections-/wiki/Week-1-%E2%80%90-Data:-My-Process-for-Designing-a-Database)
+
+
+Week 1 - [One Pager](https://github.com/Muneeb231/Weekly-Data-AI-ML-Reflections-/wiki/Week-1-%E2%80%90-Data:-My-Process-for-Designing-a-Database)
