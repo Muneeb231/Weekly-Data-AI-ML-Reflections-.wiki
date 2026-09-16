@@ -18,7 +18,7 @@ Along with the ML Specialization course, I reviewed my notes on important mathem
   - Types:
     - Clustering - Groups data into categories, finds patterns based off of raw data. Used in marketing, ads, etc.
 
-- Cost = basically tlls machine how wrong they are
+- Cost = tells machine how wrong it is
   - \# of errrors / # of predictions
 - The study of machine learning can be oversimplified to the minimization of the cost function. 
 
