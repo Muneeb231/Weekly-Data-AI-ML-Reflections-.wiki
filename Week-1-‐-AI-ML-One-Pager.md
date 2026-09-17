@@ -23,6 +23,18 @@ Along with the ML Specialization course, I reviewed my notes on important mathem
 - The study of machine learning can be oversimplified to the minimization of the cost function. 
 
 ### Matrices
+Dot product:
+
+Given two vectors:
+* $\mathbf{A} = [1, 2]$
+* $\mathbf{B} = [2, 4]$
+
+The dot product $\mathbf{A} \cdot \mathbf{B}$ is calculated as:
+
+$$\mathbf{A} \cdot \mathbf{B} = (1 \times 2) + (2 \times 4)$$
+$$\mathbf{A} \cdot \mathbf{B} = 2 + 8$$
+$$\mathbf{A} \cdot \mathbf{B} = 10$$
+
 
 ### Calculus
 
