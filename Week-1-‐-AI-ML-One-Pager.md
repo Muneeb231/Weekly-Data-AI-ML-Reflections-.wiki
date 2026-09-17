@@ -22,5 +22,7 @@ Along with the ML Specialization course, I reviewed my notes on important mathem
   - \# of errrors / # of predictions
 - The study of machine learning can be oversimplified to the minimization of the cost function. 
 
-### Matricies
+### Matrices
+
+### Calculus
 
