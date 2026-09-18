@@ -1,8 +1,8 @@
-**Context**
+# **Context**
 
 This week I worked through a problem set from Harvard's CS50 Databases course involving an airport system. The database included modeling passengers, flights, airlines, and concourses. Rather than just posting the final schema, I wanted to document the process I used to get there, since that's the part that's actually reusable on future projects.
 
-**The Process**
+# **The Process**
 1) List your entities: Passengers, Flights, Airlines, Concourses.
 2) For every pair of entities, ask: "is there a real-world relationship here?"
 Passenger ↔ Flight — yes, obviously.
