@@ -35,6 +35,3 @@ $$\mathbf{A} \cdot \mathbf{B} = (1 \times 2) + (2 \times 4)$$
 $$\mathbf{A} \cdot \mathbf{B} = 2 + 8$$
 $$\mathbf{A} \cdot \mathbf{B} = 10$$
 
-
-### Calculus
-
