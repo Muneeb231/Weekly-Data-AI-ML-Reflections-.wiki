@@ -55,3 +55,22 @@ Feature engineering is the practice of combining or modifying features based off
 
 ### Polynomial Regression
  when dealing with features to the "power of" ie xij^2 xij^4 etc, feature scaling becomes more important as the weights of each feature matter more. ie each change to a weight multiplies and changes the function more and more as the power grows.
+
+
+
+
+
+---
+
+
+
+y = price
+predicted price is = y^
+
+x1 = sq footage - weight small
+x2 = age - weight large
+
+- if both influence equally
+
+to solve this:
+feature scaling
